@@ -4,8 +4,8 @@ project:
   title:        "4-Bit Magnitude Comparator"      # Project title
   author:       "Mahmoud"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
-  language:     "4-bit magnitude comparator comparing A (ui[3:0]) and B (ui[7:4])" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  description:  "4-bit magnitude comparator comparing A (ui[3:0]) and B (ui[7:4])"      # One line description of what your project does
+  language:     "" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
   # How many tiles your design occupies? A single tile is about 167x108 uM.
